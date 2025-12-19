@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+}
+
+/*خلفية دائرية بتبدا من فوق*/
+body{
+    background: radial-gradient(circle at top,#111427,#0a0a17);
+}
+
+/*تنظيم اللوجو و اللينكات مع بعض*/
+header{
+    position:sticky;
+    top: 0;
+    padding: 20px 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #0f0f1e;
+}
+
+/*تنظيم اللوجو*/
+.logo{
+    display: flex;
+    color: #00ff88;
+    align-items: center;
+    font-family: "Orbitron", sans-serif;
+    font-size: 25px;
+}
+
+/*تنظيم اللينكات نفسها*/
+.navbar a{
+    color: #e0e0ff;
+    text-decoration: none;
+    padding: 0px 8px;
+    font-family: "Roboto", sans-serif;
+}
+
+/*لما نقف بالماوس علي اللينك*/
+.navbar a:hover{
+    text-decoration: underline #00ff88;
+}
+
+/*تنظيم الكلام مع الصورة في الجزا الاول*/
+main{
+    padding: 20px 60px;
+    color: #e0e0ff;
+    display: flex;
+}
+
+/*تنظيم العنوان الرئيسي*/
+main h1{
+    padding-top: 100px ;
+    font-family: "Orbitron", sans-serif;
+    font-size: 60px;
+    width: 700px;
+    line-height: 90px;
+}
+
+/*بلون جزا من الكلام اللي في العنوان*/
+main h1 .head1{
+    background: linear-gradient(90deg,#00ff88,#00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/*تنظيم البرجراف*/
+main p{
+    color: #e0e0ff;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    padding-top: 30px;
+    line-height: 40px;
+}
+
+/**/
+main button{
+    background: #00ff88;
+    border-radius: 30px;
+    margin-top: 30px;
+    width: 200px;
+    height: 60px;
+}
+
+/**/
+main button:hover{
+    cursor:pointer;
+    box-shadow: 0px 10px 30px rgba(0 , 255 , 136 , 0.4);
+    translate: 0px -5px;
+}
+
+/*تنظيم الصورة*/
+main img{
+    width: 500px;
+    height: 600px;
+    border-radius: 30px;
+    animation: image 5s infinite ease-in-out;
+}
+
+@keyframes image{
+    0%, 100%{
+        translate: 0px;
+    }
+    50%{
+        translate: 0PX -20px;
+    }
+}
+
+/*تنظيم النبذة القصيرة اللي عن ال AI*/
+.intro{
+    background-color:#1a1a2e;
+    padding: 60px 60px;
+}
+
+/*تنطيم العنوان بتاع النبذة عن ال AI*/
+.intro .head-intro{
+    font-family: "Orbitron", sans-serif;
+    font-size: 40px;
+    background: linear-gradient(90deg,#00ff88,#00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/*تنظيم البرجراف بتاعها*/
+.intro p{
+    font-family: "Roboto", sans-serif;
+    color: #e0e0ff;
+    line-height: 30px;
+    padding-top: 20px;
+}
+
+/*بداية ال cards */
+.applications{
+    background-color:#1a1a2e;
+}
+
+/*العنوان الكبير بتاع ال cards*/
+.applications .head-apps{
+    font-family: "Orbitron", sans-serif;
+    padding: 40px 25%;
+    font-size: 40px;
+    background: linear-gradient(90deg,#00ff88,#00d4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+/*تنظيم ال cards مع بعضهم*/
+.applications .cards{
+     display: flex;
+     flex-wrap: wrap;
+     padding: 0px 100px;
+     gap: 40px;
+}
+
+/*تنظيم محتويات الكارد و مكانها*/
+.applications .medicine, .engineer, .industry, .economic, .education{
+    color: #e0e0ff;
+    font-family: "Roboto", sans-serif;
+    background: rgba(255,255,255,0.05);
+    border-radius: 20px;
+    border: 1px solid rgba(0 , 255 , 136 , 0.2);
+    padding: 0px 40px;
+    width: 300px;
+    height: 350px;
+    margin: 30px 0px;
+    transition: 0.4s;
+}
+
+/*تنظيم لما اقم بالماوس علي ال cards*/
+.applications .medicine:hover, .engineer:hover, .industry:hover, .economic:hover, .education:hover{
+    translate: 0px -15px;
+    box-shadow: 0px 20px 40px rgba(0 , 255 , 136 , 0.2);
+    border-color: #00ff88;
+    cursor: pointer;
+}
+
+    /*تنظيم الايقونات*/
+.applications  i{
+    color: #00ff88;
+    font-size: 40px;
+    padding-top: 40px;
+}
+
+/*تنظيم عنوان كل ال fields*/
+.applications .head-medicine, .head-engineer, .head-industry, .head-economic, .head-education{
+    padding-top: 20px;
+    font-size: 30px;
+}
+
+/*تنظيم عناصر كل ال fields*/
+.applications  ul{
+    padding-top: 20px;
+}
+
+
+/*تنظيم learn more لكل ال fields*/
+.applications .learn{
+    padding: 20px 0px;
+    color: #00ff88;
+    text-decoration: none;
+}
+
+footer {
+        margin: 80px
+}
+
+footer h3{
+    color: #e0e0ff;
+    font-family: "Roboto", sans-serif;
+
+}
+
+/**/
+footer form input{
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    margin: 10px 350px;
+    padding: 10px 20px;
+    color: #e0e0ff;
+    font-family: "Roboto", sans-serif;
+    border: none;
+    width: 400px;
+}
+
+/**/
+footer form textarea{
+    background: rgba(255,255,255,0.1);
+    border-radius: 10px;
+    color: #e0e0ff;
+    margin: 10px 350px;
+    padding: 10px 20px;
+    font-family: "Roboto", sans-serif;
+    border: none;
+    width: 400px;
+}
+
+footer form button{
+    background: #00ff88;
+    font-family: "Roboto", sans-serif;
+    margin: 10px 350px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    width: 450px;
+    transition: 0.5s;
+}
+
+footer form button:hover{
+    box-shadow: 0px 10px 30px rgba(0 , 255 , 136 , 0.4);
+    cursor: pointer;
+    translate: 0px -5px;
+}
+
+/*تنظيم الخلفية المتحركة*/
+#particles-js{
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    top:0;
+    left: 0;
+    z-index: -1;
+}

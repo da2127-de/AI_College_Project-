@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>project</title>
+    <!--استدعاء لمكتبة خطوط جوجل-->
+         <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Roboto:wght@300;400;500&display=swap" 
+         rel="stylesheet">
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" 
+         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" 
+         crossorigin="anonymous" referrerpolicy="no-referrer" />
+         <link rel="stylesheet" href="engineer.css">
+</head>
+<body>
+    <!-- الnavbar -->
+    <header class="header">
+        <div class="logo">
+            <i class="fa-solid fa-helmet-safety"></i>
+            <p>Engineering</p>
+        </div>
+        <nav class="navbar">
+            <a href="#" class="nav-field" data-field="computer">Computer Engineering</a>
+            <a href="#" class="nav-field" data-field="chemical">Chemical Engineering</a>
+            <a href="#" class="nav-field" data-field="aerospace">Aerospace Engineering</a>
+            <a href="#" class="nav-field" data-field="mechanical">Mechanical Engineering</a>
+        </nav>
+    </header>
+    <!-- أول البيدج -->
+    <section class="home">
+        <div class="home-content">
+            <!-- المقدمة -->
+            <h3>It is</h3>
+            <h2>Engineering</h2>
+            <p>
+                Where machines learn, systems adapt, and ideas come alive.
+                <br>Here, intelligence merges with precision , turning theory into power,<br>
+                and innovation into reality
+                <br>From smart systems to self-learning machines, <br>every design __ shapes
+                a faster , smarter future and that future starts here.
+            </p>
+
+        </div>
+     
+        <!-- زرار التطبيقات -->
+        <a href="#applications" class="btn-box">Explore applications</a>
+        <!-- الصورة اللي على الجنب -->
+        <img class="img" src="Ai.jpeg">
+   </section>
+
+   <!-- سكشن التطبيقات -->
+   <section id="applications" class="applications-section">
+        <h1>AI Applications in Engineering</h1>
+        <p>
+            AI is transforming every branch of Engineering __ from machines that repair themselves
+            ,<br> to systems that predicate failures before they happen . Below, explore reality
+            applications that are already shaping the future.
+        </p>
+        <!-- أزرار المجالات -->
+         <div class="fields-buttons">
+            <button class="field-btn" data-field="computer">Computer Engineering</button>
+            <button class="field-btn" data-field="chemical">Chemical Engineering</button>
+            <button class="field-btn" data-field="aerospace">Aerospace Engineering</button>
+            <button class="field-btn" data-field="mechanical">Mechanical Engineering</button>
+         </div>
+         <!-- صناديق المجالات -->
+          <!-- computer Engineering -->
+         <div id="computer" class="field-box">
+            <h2>Computer Engineering</h2>
+            <p class="field-text">
+                AI helps in optimizing software design and hardware architecture. It enables intelligent
+                data processing, adaptive systems, and machine learning applications that improve efficiency
+                and innovation.
+            </p>
+                <p>
+                    Example: AI-based network traffic prediction system.
+                </p>
+                <video controls loop autoplay muted>
+                    <source src="com.mp4" type="video/mp4">
+                </video>
+         </div>
+         <!-- chemical engineering -->
+          <div id="chemical" class="field-box">
+            <h2>Chemical Engineering</h2>
+            <p class="field-text">
+                AI improves chemical process simulations and reaction predictions, enhances production
+                efficiency, and enables smarter monitoring of chemical plants and safety systems.
+            </p>
+                <p>
+                    Example: AI for optimizing chemical plant operations.
+                </p>
+                <video controls loop autoplay muted>
+                    <source src="che.mp4" type="video/mp4">
+                </video>
+         </div>
+         <!-- Aerospace Engineering -->
+          <div id="aerospace" class="field-box">
+            <h2>Aerospace Engineering</h2>
+            <p class="field-text">
+                AI aids in aircraft design, flight path optimization, predictive maintenance, and autonomous
+                navigation systems, making aerospace engineering safer and more efficient.
+            </p>
+                <p>
+                    Example: AI-driven predictive maintenance for airplanes.
+                </p>
+                <video controls loop autoplay muted>
+                    <source src="air.mp4" type="video/mp4">
+                </video>
+         </div>
+         <!-- mechanical engineering -->
+          <div id="mechanical" class="field-box">
+            <h2>Mechanical Engineering</h2>
+            <p class="field-text">
+                AI helps in robotic automation, mechanical system optimization, predictive maintenance,
+                and adaptive manufacturing processes, boosting productivity and precision.
+            </p>
+                <p>
+                    Example: AI for predictive maintenance in manufacturing machines.
+                </p>
+                <video controls loop autoplay muted>
+                    <source src="mic.mp4" type="video/mp4">
+                </video>
+         </div>
+   </section>
+   <!-- javascript -->
+    <script>
+        const buttons= document.querySelectorAll('.field-btn');
+        const navLinks=document.querySelectorAll('.nav-field');
+        const boxes= document.querySelectorAll('.field-box');
+
+        function showBox(fieldId)
+        {
+            boxes.forEach(box => box.style.display='none');
+            const box= document.getElementById(fieldId);
+            if(box){
+                box.style.display='block';
+                box.scrollIntoView({behavior: "smooth", block: "start"});
+            }
+        }
+        buttons.forEach(btn => {
+            btn.addEventListener('click',() =>
+        {
+            const field = btn.getAttribute('data-field');
+            showBox(field);
+        });
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', (e) =>
+            {
+            e.preventDefault();
+            const field =
+            link.getAttribute('data-field');
+            showBox(field);
+        });
+    });
+    </script>
+</body>
+</html>
